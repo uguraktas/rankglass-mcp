@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"rankglass": {
+			"type": "http",
+			"url": "https://app.rankglass.com/api/mcp"
+		}
+	}
+}

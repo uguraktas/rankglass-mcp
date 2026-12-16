@@ -1,0 +1,16 @@
+{
+	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+	"name": "rankglass",
+	"displayName": "Rankglass",
+	"version": "1.0.0",
+	"description": "App Store and Google Play ASO data in your AI app: keyword ranks and rank changes, competitors, store page changes and your listing score. Hosted, read-only MCP server with OAuth sign-in.",
+	"author": {
+		"name": "Rankglass",
+		"email": "hi@rankglass.com",
+		"url": "https://rankglass.com"
+	},
+	"homepage": "https://rankglass.com/mcp",
+	"repository": "https://github.com/uguraktas/rankglass-mcp",
+	"license": "MIT",
+	"keywords": ["aso", "app store optimization", "app store", "google play", "keyword rankings", "competitors"]
+}
