@@ -1,0 +1,26 @@
+{
+	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+	"name": "com.rankglass/rankglass",
+	"title": "Rankglass",
+	"description": "App Store and Google Play ASO data: your keyword ranks, rank changes, competitors and listing score.",
+	"version": "1.0.0",
+	"websiteUrl": "https://rankglass.com/mcp",
+	"icons": [
+		{
+			"src": "https://rankglass.com/images/brand/rankglass-logo-512.png",
+			"mimeType": "image/png",
+			"sizes": ["512x512"]
+		},
+		{
+			"src": "https://rankglass.com/images/brand/rankglass-logo.svg",
+			"mimeType": "image/svg+xml",
+			"sizes": ["any"]
+		}
+	],
+	"remotes": [
+		{
+			"type": "streamable-http",
+			"url": "https://app.rankglass.com/api/mcp"
+		}
+	]
+}
